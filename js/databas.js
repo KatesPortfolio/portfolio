@@ -9,7 +9,7 @@ const projects = [
         process: "Hur processen såg ut...",
         how: "Metod och genomförande...",
         imageProfile: "../assets/design/Kallocain/kallocainOmslag.png",
-        images: [] // Tom array just nu, perfekt för dina bilder sen!
+        images: ["../assets/design/Kallocain/Kallocain1.png", "../assets/design/Kallocain/Kallocain2.png", "../assets/design/Kallocain/Kallocain3.png"] // Tom array just nu, perfekt för dina bilder sen!
     },
     {
         id: 2,
@@ -30,7 +30,7 @@ const projects = [
         process: "",
         how: "",
         imageProfile: "../assets/design/Barrelracing/BarrelracingOmslag.png",
-        images: []
+        images: ["../assets/design/Barrelracing/Barrelracing1.png"],
     },
     {
         id: 4,
@@ -41,7 +41,7 @@ const projects = [
         process: "",
         how: "",
         imageProfile: "../assets/design/CountryAlbum/Mockup.png",
-        images: []
+        images: ["../assets/design/CountryAlbum/Countryalbum1.png"],
     },
 
     // --- UTVECKLINGSPROJEKT (DEVELOPMENT) ---
@@ -131,5 +131,6 @@ const projects = [
         how: "",
         images: [],
         link: "",
-    }
+    },
+
 ];

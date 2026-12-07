@@ -72,6 +72,13 @@ function renderProjects(containerId, categories) {
             tools.appendChild(toolBubble);
         });
 
+        if (hasLink) {
+            const liveBadge = document.createElement("span");
+            liveBadge.className = "project-live-badge";
+            liveBadge.textContent = "Live website ↗";
+            tools.appendChild(liveBadge);
+        }
+
         // Bygg upp ordningen: imgWrapper -> title -> description -> tools
         text.appendChild(title);
         text.appendChild(description);
