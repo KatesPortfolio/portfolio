@@ -1,4 +1,4 @@
-:root{
+/* :root{
     --navigation-background: #6a6352de;
     --body-background: #dfccb149;
     --title-color1: #6a6352de;
@@ -8,10 +8,23 @@
     --text-color2-hover: #dfccb1b0;
     --button-background: #98a086cc;
     --footer-background: #98a086d6;
-}
+} */
 
 
 /*--------------------SECTION-1-------------------*/
+
+/* .aboutme-img-container-1{
+    width: 100%;
+    height: 100vh;
+    border-radius: 10px;
+    margin-top: 30px;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image: url("../assets/profil/IMG_9042.JPG");
+}
+
 .aboutMe-section-1{
     display: flex;
     gap: 100px;
@@ -44,6 +57,7 @@
     background-color: var(--button-background);
     border:none;
     padding: 20px;
+    margin-top: 20px;
 }
 
 .university-title, .university-knowledge, .work-title, .work-knowledge{
@@ -51,31 +65,283 @@
     font-size: 16px;
     margin-top: 5px;
     margin-bottom: 5px;
-}
+} */
 
 /*--------------------SECTION-2-------------------*/
 
-.aboutMe-section-2, .aboutMe-section-3{
+/* #aboutMe-picture{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    margin-top: 40px;
+    
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image: url("../assets/profil/IMG_9167.JPG");
+} */
+
+/* .aboutMe-section-2, .aboutMe-section-3{
     display: flex;
+    justify-content: center;
     gap: 100px;
     padding: 50px;
-}
+    margin-top: 240px;
+} */
 
-.studio-information{
+/* .studio-information{
     width: 80%;
-}
+} */
 
-.title-information{
-  font-family: 'CrimsonTextRegular'; 
-  font-size: 38px;
-  color: var(--title-color1);
-}
+/* .title-information{
+    font-family: 'CrimsonTextRegular'; 
+    font-size: 38px;
+    color: var(--title-color1);
+} */
 
-.paragraph-information{
+/* .paragraph-information{
     font-family: 'JostRegular'; 
     font-size: 16px;
     color: var(--text-color);
+    
+    width: 100%;
+} */
 
-    width: 50%;
+/*--------------------SECTION-3-------------------*/
+/* .aboutMe-section-3{
+    margin-top: 20px;
 }
 
+.aboutme-img-container-3{
+    width: 100%;
+    height: 100vh;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image: url("../assets/profil/IMG_7425.JPG");
+    border-radius: 10px;
+} */
+
+
+
+:root {
+    --nav-bg: #6a6352de;
+    --page-bg: #e7e2d3;
+    --card-sage: #a4ad92;
+    --placeholder-sage: #c4c9b8;
+    --title-olive: #76705d;
+    --text-dark: #181818;
+    --text-muted: #555249;
+    --text-light: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--page-bg);
+    color: var(--text-dark);
+    font-family: 'JostRegular', sans-serif;
+    line-height: 1.55;
+}
+
+.about-page {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 48px 36px 90px;
+}
+
+/* ---------------- SEKTION 1: ABOUT ME + PORTRÄTT ---------------- */
+.about-hero {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 56px;
+    align-items: start;
+    margin-bottom: 96px;
+}
+
+.about-heading {
+    font-family: 'CrimsonTextRegular', serif;
+    font-size: clamp(2.1rem, 3.5vw, 2.9rem);
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    color: var(--title-olive);
+    margin: 0 0 18px 0;
+    text-transform: uppercase;
+}
+
+.about-intro {
+    font-family: 'JostMedium', sans-serif;
+    font-size: 0.95rem;
+    margin: 0 0 16px 0;
+    color: var(--text-dark);
+}
+
+.about-text p {
+    font-size: 0.95rem;
+    margin: 0 0 18px 0;
+    max-width: 48ch;
+}
+
+.about-outro {
+    font-family: 'JostMedium', sans-serif;
+    font-size: 0.9rem;
+    margin-top: 22px;
+}
+
+/* Höger kolumn: bild med svag lager-skugga + info-kort under */
+.about-profile-column {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.portrait-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 340px;
+}
+
+/* Subtil lager-effekt bakom bilden som på skissen */
+/* .portrait-wrapper::before {
+    content: "";
+    position: absolute;
+    inset: 10px -10px -10px 10px;
+    background-color: rgba(152, 160, 134, 0.35);
+    border-radius: 12px;
+    z-index: 0;
+} */
+
+.portrait-img {
+    position: relative;
+    z-index: 1;
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 4.1;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 12px;
+}
+
+.credentials-card {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 400px;
+    margin-top: 18px;
+    margin-right: -12px;
+    padding: 16px 18px;
+    background-color: var(--card-sage);
+    border-radius: 10px;
+    font-size: 0.9rem;
+    line-height: 1.45;
+    color: var(--text-dark);
+}
+
+.credentials-card p {
+    margin: 0 0 10px 0;
+}
+
+.credentials-card p:last-child {
+    margin-bottom: 0;
+}
+
+.credentials-card strong {
+    font-family: 'JostMedium', sans-serif;
+    font-weight: 600;
+}
+
+/* ---------------- SEKTION 2 & 3: ART STUDIO & CODING ---------------- */
+.feature-row {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 52px;
+    align-items: center;
+    margin-bottom: 92px;
+}
+
+.feature-row--reverse .feature-media {
+    order: 2;
+}
+
+.feature-row--reverse .feature-content {
+    order: 1;
+}
+
+.feature-media {
+    width: 100%;
+}
+
+.feature-placeholder {
+    width: 100%;
+    aspect-ratio: 16 / 10.5;
+    background-color: var(--placeholder-sage);
+    border-radius: 4px;
+}
+
+.feature-img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10.5;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.feature-content {
+    max-width: 60ch;
+}
+
+.feature-title {
+    font-family: 'CrimsonTextRegular', serif;
+    font-size: clamp(1.6rem, 2.5vw, 2.1rem);
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    color: var(--title-olive);
+    margin: 0 0 12px 0;
+    text-transform: uppercase;
+}
+
+.feature-content p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: var(--text-muted);
+    margin: 0;
+}
+
+/* ---------------- RESPONSIVT (MOBIL & SURFPLATTA) ---------------- */
+@media (max-width: 860px) {
+    .about-page {
+        padding: 32px 20px 64px;
+    }
+
+    .about-hero,
+    .feature-row {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        margin-bottom: 64px;
+    }
+
+    .about-profile-column {
+        align-items: center;
+    }
+
+    .credentials-card {
+        margin-right: 0;
+        max-width: 340px;
+    }
+
+    .feature-row--reverse .feature-media {
+        order: 1;
+    }
+
+    .feature-row--reverse .feature-content {
+        order: 2;
+    }
+
+    .feature-content {
+        max-width: none;
+    }
+}

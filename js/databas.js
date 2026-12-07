@@ -4,10 +4,11 @@ const projects = [
         id: 1,
         category: "design",
         title: "Kallocain",
-        tools: ["Affinity Designer"], // Använder en array om du använt flera verktyg
-        description: "En kort beskrivning av projektet här.",
+        tools: ["Affinity"], // Använder en array om du använt flera verktyg
+        description: "Designed for a school project based on Karin Boye’s dystopian novel Kallocain, which follows a society that uses the drug Kallocain to control its citizens. While reading, I envisioned the system playing checkmate with people’s lives—a concept I developed further into the cover design.",
         process: "Hur processen såg ut...",
         how: "Metod och genomförande...",
+        imageProfile: "../assets/design/Kallocain/kallocainOmslag.png",
         images: [] // Tom array just nu, perfekt för dina bilder sen!
     },
     {
@@ -25,9 +26,10 @@ const projects = [
         category: "design",
         title: "Barrelracing",
         tools: ["Affinity"],
-        description: "",
+        description: "Barrelracing was my first graphic design project at Malmö University. While getting to know how Affinity worked, I chose to focus on barrel racing, drawing it freehand with inspiration from classic, old-school rodeos.",
         process: "",
         how: "",
+        imageProfile: "../assets/design/Barrelracing/BarrelracingOmslag.png",
         images: []
     },
     {
@@ -35,81 +37,97 @@ const projects = [
         category: "design",
         title: "Country album",
         tools: ["Affinity"],
-        description: "",
+        description: "Created during a continuation course in graphic design, this project was all about designing an album cover that represents who we are. Naturally, I chose country music and horses. The cover was illustrated freehand in Affinity.",
         process: "",
         how: "",
+        imageProfile: "../assets/design/CountryAlbum/Mockup.png",
         images: []
     },
 
     // --- UTVECKLINGSPROJEKT (DEVELOPMENT) ---
     {
         id: 5, // Fortsätt på ID-räkningen om de är i samma array
-        category: "development",
+        category: "webdevelopment",
         title: "MAU Gossip",
         tools: ["JavaScript", "HTML", "CSS"], 
-        description: "Beskrivning av webbappen eller spelet.",
+        description: "Developed as a group project, this interactive location-based game encourages players to physically explore Malmö. The story follows an elite group of real estate students hiding a dark secret that players must uncover. (Note: The game interface is in Swedish)",
         process: "",
         how: "",
-        images: [] 
+        imageProfile: "../assets/design/MauGossip/mauGossipOmslag.png",
+        images: [],
+        link: "https://webshare.mau.se/aq2513/Crossmedia-projekt/html/homePage.html", 
     },
     {
         id: 6,
-        category: "development",
+        category: "webdevelopment",
         title: "Highland cows",
-        tools: ["JavaScript"],
+        tools: ["JavaScript", "Figma"],
         description: "",
         process: "",
         how: "",
         images: []
     },
+    // {
+    //     id: 7,
+    //     category: "webdevelopment",
+    //     title: "Icecream Shop",
+    //     tools: ["JavaScript"],
+    //     description: "",
+    //     process: "",
+    //     how: "",
+    //     images: []
+    // },
+    // {
+    //     id: 8,
+    //     category: "webdevelopment",
+    //     title: "Snake",
+    //     tools: ["JavaScript"],
+    //     description: "",
+    //     process: "",
+    //     how: "",
+    //     images: []
+    // },
+    // {
+    //     id: 9,
+    //     category: "webdevelopment",
+    //     title: "Cozy Farm Game",
+    //     tools: ["JavaScript"],
+    //     description: "",
+    //     process: "",
+    //     how: "",
+    //     images: []
+    // },
+
+    // {
+    //     id: 11,
+    //     category: "design",
+    //     title: "Girl from the Prairie",
+    //     tools: ["Figma"],
+    //     description: "",
+    //     process: "",
+    //     how: "",
+    //     images: []
+    // },
     {
-        id: 7,
-        category: "development",
-        title: "Icecream Shop",
-        tools: ["JavaScript"],
+        id: 12,
+        category: "gamedevelopment",
+        title: "Roll a ball",
+        tools: ["Unity", "Rider", "C#"],
         description: "",
         process: "",
         how: "",
-        images: []
+        images: [],
+        link: "",
     },
     {
-        id: 8,
-        category: "development",
-        title: "Snake",
-        tools: ["JavaScript"],
+        id: 13,
+        category: "animation",
+        title: "Rustys christmas",
+        tools: ["Blender"],
         description: "",
         process: "",
         how: "",
-        images: []
-    },
-    {
-        id: 9,
-        category: "development",
-        title: "Cozy farm game",
-        tools: ["JavaScript"],
-        description: "",
-        process: "",
-        how: "",
-        images: []
-    },
-    {
-        id: 9,
-        category: "design",
-        title: "highland cow",
-        tools: ["figma"],
-        description: "",
-        process: "",
-        how: "",
-        images: []
-    },
-    {
-        id: 10,
-        category: "design",
-        title: "girl from the prairie",
-        tools: ["figma"],
-        description: "",
-        process: "",
-        how: "",
-        images: []
+        images: [],
+        link: "",
     }
 ];

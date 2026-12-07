@@ -51,31 +51,151 @@ body {
     display: grid;
     grid-template-columns: repeat(3, 1fr); /* 3 exakt lika breda kolumner */
     gap: 40px 20px; /* 40px mellanrum vertikalt, 20px horisontellt */
+    padding: 40px;
 }
 
 /* Det enskilda projektkortet */
 .project-card {
     display: flex;
+    gap: 10px;
+    padding:12px;
+    justify-content: space-between;
     flex-direction: column;
 }
 
 /* Den grågröna rutan för bilden från din skiss */
-.project-image-placeholder {
-    background-color: #c2c5bb; 
+.project-image-wrapper{
+   /* background-color: #c2c5bb;*/
+    width: 100%;
+    aspect-ratio: 3 / 2; /* Ger en perfekt rektangulär form */
+    margin-bottom: 15px;
+    border-radius: 10px;
+    object-fit: cover; /* Ser till att bilden fyller rutan utan att sträckas */
+    object-position: center; /* Centrerar bilden i rutan */
+}
+
+.project-image{
     width: 100%;
     aspect-ratio: 4 / 3; /* Ger en perfekt rektangulär form */
     margin-bottom: 15px;
+    border-radius: 10px;
+    object-fit: cover; /* Ser till att bilden fyller rutan utan att sträckas */
 }
+
 
 /* Texten under bilden */
 .project-title {
-    font-size: 1.1rem;
+    font-size: 1.7rem;
     margin: 0 0 5px 0;
     font-weight: normal;
+    font-family: 'GaramoundSemibold';
+    color: var(--title-color1);
 }
 
 .project-tools {
-    font-size: 0.8rem;
+    font-size: 1.2rem;
     color: var(--title-color1);
     margin: 0;
+}
+
+
+
+.project-info {
+    width: 100%; 
+    font-family: 'JostRegular';              
+}
+
+.see-more-btn{
+    width: 124px;
+    height: 34px;
+    border: none;
+    border: none;
+    background-color: transparent;
+    }
+    
+    /* .arrow-icon{
+        width: 20px;
+        height: 20px;
+        margin-left: 5px;
+        fill: #dfccb149;
+        stroke: #dfccb149;
+    } */
+
+    .arrow-icon {
+    width: 20px;
+    height: 20px;
+    margin-left: 5px;
+    /* Gör ikonen ljusare och justerar transparensen för att matcha färgen */
+    filter: brightness(0.8) sepia(0.3); 
+    opacity: 5; 
+}
+
+/*-----------------------------AI----------------------------*/
+
+
+.portfolio-intro {
+    padding: 70px 40px 30px;
+}
+
+.portfolio-intro h1 {
+    font-family: 'GaramoundSemibold';
+    font-size: 64px;
+    color: var(--title-color1);
+    margin: 10px 0;
+}
+
+.portfolio-intro p {
+    font-family: 'JostRegular';
+    font-size: 17px;
+    color: var(--text-color);
+}
+
+@media (max-width: 700px) {
+    .portfolio-intro {
+        padding: 40px 20px;
+    }
+
+    .portfolio-intro h1 {
+        font-size: 42px;
+    }
+}
+
+
+
+
+
+/* Programvaror och verktyg */
+.project-tools {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+/* Gröna bubblor */
+.tool-bubble {
+    display: inline-flex;
+    align-items: center;
+    background-color: #98a086d6;
+    color: #263322;
+    padding: 7px 14px;
+    border-radius: 30px;
+    font-family: 'JostMedium';
+    font-size: 14px;
+    width: fit-content;
+}
+
+.project-card {
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+    flex-direction: column;
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    border-radius: 12px;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
 }

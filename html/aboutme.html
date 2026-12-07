@@ -3,13 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/fonts.css">
     <link rel="stylesheet" href="../css/aboutme.css">
     <title>ABOUT ME</title>
 </head>
 <body>
-        <header class="main-header">
+    <header class="main-header">
+        <a href="index.html" class="logo">KATARINA</a>
+        <nav>
+            <a href="aboutme.html">ABOUT ME</a>
+        </nav>
+    </header>
+        <!-- <header class="main-header">
         <nav class="nav-left">
             <a href="index.html">ABOUT</a>
             <a href="../html/artwork.html">ARTWORK</a>
@@ -18,8 +25,65 @@
             <a href="#">DESIGN</a>
             <a href="#">DEVELOPMENT</a>
         </nav>
-    </header>
-    <main>
+    </header> -->
+    <main class="about-page">
+    <!-- Sektion 1: Intro + Porträtt -->
+    <section class="about-hero">
+        <div class="about-text">
+            <h1 class="about-heading">ABOUT ME</h1>
+            <p class="about-intro">Hi, I'm Katarina.</p>
+            <p>
+                This site is a collection of my journey so far. With a degree in Media Technical Software Development and Design makes my passion for turning creative designs into functional code. I love the process of building things from scratch and have a keen eye for detail (yes, I'm the one who needs every pixel to be in its right place!)
+            </p>
+            <p>
+                When I'm not developing, I pour my creativity into my art. I even run a small side business where I sell my work —it's my favorite way to spend my weekends and a big part of who I am.
+            </p>
+            <p class="about-outro">
+                Take a look around to get to know both the developer and the artist!
+            </p>
+        </div>
+
+        <aside class="about-profile-column">
+            <div class="portrait-wrapper">
+                <img src="../assets/profil/IMG_9042.JPG" alt="Katarina sittande i en träpaviljong med utsikt över berg" class="portrait-img">
+            </div>
+            <div class="credentials-card">
+                <p><strong>Education:</strong> Bachelor of Science with a Major in Media Technology</p>
+                <p><strong>Experience:</strong> Kanton in Sweden - costume service, stores, Github</p>
+            </div>
+        </aside>
+    </section>
+
+    <!-- Sektion 2: Bild vänster, Art Studio höger -->
+    <section class="feature-row">
+        <div class="feature-media">
+            <!-- Byt ut .feature-placeholder mot <img src="..." alt="Art studio" class="feature-img"> när bilden är klar -->
+            <div class="feature-placeholder" aria-hidden="true"></div>
+        </div>
+        <div class="feature-content">
+            <h2 class="feature-title">BACKGROUND</h2>
+            <p>
+                Customer-focused professional with several years of experience in customer service, retail and hospitality. Experienced in communication, problem-solving, customer relations and working in fast-paced environments.
+Alongside my professional experience, I have an educational background in web design and software development and am currently expanding my creative skills through animation studies.
+I am adaptable, motivated and interested in opportunities where I can combine my interpersonal skills with my growing digital and creative expertise.
+            </p>
+        </div>
+    </section>
+
+    <!-- Sektion 3: Coding vänster, Bild höger -->
+    <section class="feature-row feature-row--reverse">
+        <div class="feature-media">
+            <!-- Byt ut .feature-placeholder mot <img src="..." alt="Coding" class="feature-img"> när bilden är klar -->
+            <div class="feature-placeholder" aria-hidden="true"></div>
+        </div>
+        <div class="feature-content">
+            <h2 class="feature-title">CODING</h2>
+            <p>
+                Media Technology graduate with experience in building responsive and user-friendly digital solutions using HTML, CSS, JavaScript, and C#, as well as game and 3D tools such as Unity and Blender. My background in design and visual arts gives me a sharp eye for structure, user experience, and interface details. I am used to working independently, managing my own projects, and collaborating within teams, and I am currently seeking a developer or web developer role where I can continue to grow and create well-crafted solutions.
+        </div>
+    </section>
+</main>
+    <!-- <main>
         <div class="aboutMe-section-1">
             <div class="aboutMe-leftSide">
                 <h1 id="page-title">ABOUT ME</h1>
@@ -34,11 +98,11 @@ When I’m not developing, I pour my creativity into my art. I even run a small 
                 </div>
             </div>
             <div class="aboutMe-rightSide">
-                <!-- <img id="aboutMe-picture" src=""> -->
+                <img id="aboutMe-picture" src="">
 
                 <div class="university-information">
                     <p class="university-title">Media Technology: Web Based Design and Development, Bachelor’s programme</p>
-                    <p class="university-knowledge">HTML, CSS, JAVASCRIPT, C#, ADOBE, FIGMA, AFFINITY</p>
+                    <p class="university-knowledge">HTML, CSS, JAVASCRIPT, C#, ADOBE, FIGMA, AFFINITY, UNITY, BLENDER, RIDER</p>
                     <p class="work-title">WORK</p>
                     <p class="work-knowledge">Artvise, Custom service, word</p>
                 </div>
@@ -47,9 +111,7 @@ When I’m not developing, I pour my creativity into my art. I even run a small 
 
         <div class="aboutMe-section-2">
 
-            <div class="aboutme-img-container-1">
-                <!-- <img src=""> -->
-            </div>
+            <div class="aboutme-img-container-1"></div>
 
             <div class="studio-information">
                 <h1 class="title-information">DESIGN</h1>
@@ -65,15 +127,14 @@ When I’m not developing, I pour my creativity into my art. I even run a small 
             </div>
 
             <div class="aboutme-img-container-3">
-                <!-- <img src=""> -->
-            </div>
+            <</div>
 
-        </div>
+        </div> -->
 
     </main>
       <footer>
             <div id="">
-                <!-- <img src=""><img> -->
+
             </div>
             <div id="contact-information">
                 <h3 class="footer-contact">CONTACT</h3>
@@ -85,4 +146,4 @@ When I’m not developing, I pour my creativity into my art. I even run a small 
             </div>
         </footer>
 </body>
-</html>
+</html> 

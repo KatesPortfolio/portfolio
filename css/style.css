@@ -42,7 +42,7 @@ body{
 /*-----------------------------SECTION-1----------------------------*/
 
 .section-1{
-    margin-top: 20px;
+    margin-top: 40px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -50,17 +50,23 @@ body{
 
 .img-container{
     width: 90%;
-    height: 40%;
+    height: 660px;
     
     display: flex;
     flex-direction: column;
     align-items: center;
+
+    background-image: url('../assets/profil/IMG_9170.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 10px;
 }
 
 #startside-h1, #startside-h2{
     color: var(--text-color2);
-    margin-bottom: 5px;
-    margin-top: 5px;
+    margin-bottom: 2px;
+    margin-top: 2px;
 }
 
 #startside-h1{
@@ -174,4 +180,161 @@ footer{
     font-family: 'JostSemibold';
     text-decoration: none;
     font-size: 0.9rem;
+}
+
+/*-----------------------------AI----------------------------*/
+
+
+/* HEADER */
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: var(--navigation-background);
+    font-family: 'JostSemibold';
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    letter-spacing: 2px;
+}
+
+.main-header nav a {
+    color: white;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+/* LANDING PAGE */
+
+.landing-section {
+    padding: 40px 5%;
+}
+
+.landing-heading {
+    text-align: center;
+    margin: 40px 0 60px;
+}
+
+.landing-heading h1 {
+    font-family: 'GaramoundSemibold';
+    font-size: 56px;
+    color: var(--title-color1);
+    margin-bottom: 0;
+}
+
+.landing-heading h2 {
+    font-family: 'Playball';
+    font-size: 38px;
+    color: var(--title-color2);
+    margin-top: 0;
+}
+
+.landing-heading p {
+    font-family: 'JostRegular';
+    font-size: 17px;
+}
+
+/* TWO ENTRANCES */
+
+.entrance-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.entrance {
+    min-height: 520px;
+    display: flex;
+    align-items: flex-end;
+    padding: 35px;
+    border-radius: 10px;
+    text-decoration: none;
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.3s ease;
+}
+
+.entrance:hover {
+    transform: translateY(-7px);
+}
+
+.designer-entrance {
+    background-image:
+        linear-gradient(to top, rgba(0,0,0,0.65), transparent),
+        url('../assets/profil/IMG_9170.jpg');
+}
+
+.animation-entrance {
+    background-image:
+        linear-gradient(to top, rgba(0,0,0,0.65), transparent),
+        url('../assets/profil/IMG_9167.JPG');
+}
+
+.entrance-content {
+    color: white;
+}
+
+.entrance-content h2 {
+    font-family: 'GaramoundSemibold';
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+.entrance-content p {
+    font-family: 'JostRegular';
+    font-size: 16px;
+}
+
+.explore-link {
+    display: inline-block;
+    margin-top: 20px;
+    font-family: 'JostSemibold';
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+/* FOOTER */
+
+footer {
+    margin-top: 50px;
+    background-color: var(--footer-background);
+    padding: 30px;
+    display: flex;
+    gap: 50px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    font-family: 'JostRegular';
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .landing-heading h1 {
+        font-size: 38px;
+    }
+
+    .entrance-container {
+        grid-template-columns: 1fr;
+    }
+
+    .entrance {
+        min-height: 400px;
+    }
+
+    .entrance-content h2 {
+        font-size: 38px;
+    }
+
+    .main-header {
+        padding: 20px;
+    }
 }
