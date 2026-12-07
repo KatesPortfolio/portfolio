@@ -60,12 +60,14 @@ const projects = [
     {
         id: 6,
         category: "webdevelopment",
-        title: "Highland cows",
+        title: "Highland Cows Tournament",
         tools: ["JavaScript", "Figma"],
-        description: "",
+        description: "Highland Cow Tournament is a fantasy website built as a school group project. The main goal was to explore and learn how to 3D visualize using code.",
         process: "",
         how: "",
-        images: []
+        imageProfile: "../assets/design/HighlandCow/HighlandCowTournament.png",
+        images: [],
+        link: "https://katesportfolio.github.io/HighlandCow/",
     },
     // {
     //     id: 7,

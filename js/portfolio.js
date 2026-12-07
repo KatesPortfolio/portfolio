@@ -18,8 +18,18 @@ function renderProjects(containerId, categories) {
     filteredProjects.forEach(project => {
         const card = document.createElement("article");
         card.className = "project-card";
+        // card.addEventListener("click", () => {
+        // openProcessModal(project);
+        // });
+
+        const hasLink = Boolean(project.link && project.link.trim() !== "");
+
         card.addEventListener("click", () => {
-        openProcessModal(project);
+        if (hasLink) {
+            window.open(project.link, "_blank", "noopener,noreferrer");
+        } else {
+            openProcessModal(project);
+        }
         });
 
         // 1. imgWrapper
