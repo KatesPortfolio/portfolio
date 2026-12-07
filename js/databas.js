@@ -124,12 +124,13 @@ const projects = [
     {
         id: 13,
         category: "animation",
-        title: "Rustys christmas",
+        title: "Rustys christmas in Chamonix",
         tools: ["Blender"],
-        description: "",
+        description: "A 3D modeling school project created in Blender. This animation tells the story of Rusty the dog spending his Christmas in Chamonix.",
         process: "",
         how: "",
         images: [],
+        imageProfile: "../assets/animation/RustysChristmas/rustyslandscape.png",
         link: "",
     },
 
